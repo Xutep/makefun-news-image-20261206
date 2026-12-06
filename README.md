@@ -1,6 +1,10 @@
 # The World in One Picture — 6 December 2026
 
-make.fun bounty entry: `news-image-20261206` — sum up 6 December 2026's
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Xutep/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Xutep/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+Entry for the [news-image-20261206 bounty on make.fun](https://make.fun/bounty/news-image-20261206) — sum up 6 December 2026's
 world news in one image.
 
 `main.py` (Python 3.13, standard library only) draws a 1024x1024 newspaper
